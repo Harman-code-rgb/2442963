@@ -1,0 +1,39 @@
+body{
+    background-color: azure;
+    padding: 0%;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+header{
+    background-color: rgb(10, 110, 241);
+    color: black;
+    padding: 10px;
+    text-size-adjust: 45;
+
+}
+
+nav a {
+    color: white;
+    margin: 50px;
+    text-decoration: none;
+    font-weight: italic;
+}
+
+nav a:hover {
+    text-decoration: underline ;
+}
+
+h1 {
+    color: white;
+}
+h2{
+    color: black;
+}
+
+p {
+    color: #333;
+    font-size: 20px;
+    margin: 20px 40px;
+}
